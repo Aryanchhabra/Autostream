@@ -1,0 +1,46 @@
+{
+  "company": "AutoStream",
+  "description": "Automated video editing tools for content creators",
+  "pricing": {
+    "basic": {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "videos_per_month": 10,
+      "resolution": "720p",
+      "features": [
+        "10 videos per month",
+        "720p resolution",
+        "Basic editing tools"
+      ]
+    },
+    "pro": {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "videos_per_month": "Unlimited",
+      "resolution": "4K",
+      "features": [
+        "Unlimited videos",
+        "4K resolution",
+        "AI captions",
+        "Advanced editing tools"
+      ]
+    }
+  },
+  "policies": {
+    "refund": {
+      "policy": "No refunds after 7 days",
+      "details": "Customers can request a full refund within 7 days of purchase. After 7 days, refunds are not available."
+    },
+    "support": {
+      "policy": "24/7 support available only on Pro plan",
+      "details": "Pro plan subscribers have access to 24/7 customer support. Basic plan subscribers have access to email support during business hours."
+    }
+  },
+  "features": {
+    "automated_editing": "AI-powered automated video editing",
+    "caption_generation": "Automatic caption generation (Pro plan only)",
+    "multi_resolution": "Support for multiple video resolutions",
+    "platform_integration": "Direct integration with YouTube, Instagram, TikTok, and other platforms"
+  }
+}
+
